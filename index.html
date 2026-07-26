@@ -488,7 +488,7 @@ function openPromo(cands){
     const b=document.createElement('button');
     b.textContent=GLYPH[t];
     b.style.color=state.turn==='B'?'#5b8cff':'#ffc41e';
-    b.onclick=()=>{ closePromo(); const mv=promoCands.find(m=>m.promo===t); if(mv) doMove(mv); };
+    b.onclick=()=>{ const mv=promoCands.find(m=>m.promo===t); closePromo(); if(mv) doMove(mv); };
     pBtns.appendChild(b);
   }
 }
